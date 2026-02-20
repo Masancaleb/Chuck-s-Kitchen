@@ -661,10 +661,11 @@ If you're continuing this project, here's what to do first:
 
 ## Contact
 
-**Project Repository:** [GitHub URL if available]  
+**Project Repository:** [https://github.com/Masancaleb/Chuck-s-Kitchen.git]  
 **Developer:** [Bakundi Masan Caleb]  
 **Email:** [calebmasan@gmail.com ]  
 **LinkedIn:** [https://www.linkedin.com/in/masan-caleb ]
+**LiveDemo:** [https://chuckskitchn.netlify.app/]
 
 **Trueminds Innovations Ltd**  
 **Internship Program:** Frontend Development Track  
