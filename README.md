@@ -600,7 +600,8 @@ window.addEventListener('scroll', () => {
 # Right-click index.html → "Open with Live Server"
 # Auto-reloads on file changes
 ```
-
+The live deployed version of the project can also be accessed online at https://chuckskitchn.netlify.app/
+.
 
 
 
